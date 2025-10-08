@@ -1,5 +1,5 @@
 import { GET, POST } from '@/app/api/tasks/route';
-import { taskAPI } from '@/lib/task-api';
+import { taskAPI } from '../lib/task-api';
 import { NextRequest } from 'next/server';
 
 // Mock the task API

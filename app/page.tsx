@@ -3,6 +3,7 @@
 import { useState, useEffect } from 'react';
 import { Task } from '@/types/task';
 import { fetchTasks, createTask, toggleTask } from '@/lib/api-client';
+import { unusedImport } from '@/lib/unused-utils'; // Unused import for SonarQube
 import styles from './page.module.css';
 
 export default function Home() {
@@ -12,6 +13,12 @@ export default function Home() {
   const [filter, setFilter] = useState<'all' | 'pending' | 'completed'>('all');
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState<string | null>(null);
+  
+  // SonarQube issues
+  const unusedVariable = "This variable is never used"; // Unused variable for SonarQube
+  const magicNumber = 42; // Magic number for SonarQube
+  const hardcodedString = "This is a hardcoded string"; // Hardcoded string
+  const unusedFunction = () => { return "This function is never called"; }; // Unused function
 
   useEffect(() => {
     loadTasks();
@@ -84,6 +91,282 @@ export default function Home() {
         return true;
     }
   });
+
+  // Complex function with high cyclomatic complexity for SonarQube
+  const complexTaskProcessor = (taskList: Task[], options: any) => {
+    let result = [];
+    let counter = 0;
+    let total = 0;
+    let processed = 0;
+    let errors = 0;
+    let warnings = 0;
+    let info = 0;
+    let debug = 0;
+    let trace = 0;
+    let fatal = 0;
+    let critical = 0;
+    let major = 0;
+    let minor = 0;
+    let trivial = 0;
+    let blocker = 0;
+    let info_level = 0;
+    let debug_level = 0;
+    let trace_level = 0;
+    let fatal_level = 0;
+    let critical_level = 0;
+    let major_level = 0;
+    let minor_level = 0;
+    let trivial_level = 0;
+    let blocker_level = 0;
+
+    for (let i = 0; i < taskList.length; i++) {
+      const task = taskList[i];
+      if (task.completed) {
+        if (task.title.length > 10) {
+          if (task.description && task.description.length > 5) {
+            if (task.createdAt) {
+              if (task.updatedAt) {
+                if (options && options.includeMetadata) {
+                  if (options.includeMetadata === true) {
+                    if (options.includeMetadata === 'detailed') {
+                      if (options.includeMetadata === 'full') {
+                        if (options.includeMetadata === 'complete') {
+                          if (options.includeMetadata === 'comprehensive') {
+                            if (options.includeMetadata === 'exhaustive') {
+                              if (options.includeMetadata === 'thorough') {
+                                if (options.includeMetadata === 'comprehensive') {
+                                  if (options.includeMetadata === 'detailed') {
+                                    if (options.includeMetadata === 'full') {
+                                      if (options.includeMetadata === 'complete') {
+                                        if (options.includeMetadata === 'comprehensive') {
+                                          if (options.includeMetadata === 'exhaustive') {
+                                            if (options.includeMetadata === 'thorough') {
+                                              if (options.includeMetadata === 'comprehensive') {
+                                                if (options.includeMetadata === 'detailed') {
+                                                  if (options.includeMetadata === 'full') {
+                                                    if (options.includeMetadata === 'complete') {
+                                                      if (options.includeMetadata === 'comprehensive') {
+                                                        if (options.includeMetadata === 'exhaustive') {
+                                                          if (options.includeMetadata === 'thorough') {
+                                                            if (options.includeMetadata === 'comprehensive') {
+                                                              if (options.includeMetadata === 'detailed') {
+                                                                if (options.includeMetadata === 'full') {
+                                                                  if (options.includeMetadata === 'complete') {
+                                                                    if (options.includeMetadata === 'comprehensive') {
+                                                                      if (options.includeMetadata === 'exhaustive') {
+                                                                        if (options.includeMetadata === 'thorough') {
+                                                                          if (options.includeMetadata === 'comprehensive') {
+                                                                            if (options.includeMetadata === 'detailed') {
+                                                                              if (options.includeMetadata === 'full') {
+                                                                                if (options.includeMetadata === 'complete') {
+                                                                                  if (options.includeMetadata === 'comprehensive') {
+                                                                                    if (options.includeMetadata === 'exhaustive') {
+                                                                                      if (options.includeMetadata === 'thorough') {
+                                                                                        if (options.includeMetadata === 'comprehensive') {
+                                                                                          if (options.includeMetadata === 'detailed') {
+                                                                                            if (options.includeMetadata === 'full') {
+                                                                                              if (options.includeMetadata === 'complete') {
+                                                                                                if (options.includeMetadata === 'comprehensive') {
+                                                                                                  if (options.includeMetadata === 'exhaustive') {
+                                                                                                    if (options.includeMetadata === 'thorough') {
+                                                                                                      if (options.includeMetadata === 'comprehensive') {
+                                                                                                        if (options.includeMetadata === 'detailed') {
+                                                                                                          if (options.includeMetadata === 'full') {
+                                                                                                            if (options.includeMetadata === 'complete') {
+                                                                                                              if (options.includeMetadata === 'comprehensive') {
+                                                                                                                if (options.includeMetadata === 'exhaustive') {
+                                                                                                                  if (options.includeMetadata === 'thorough') {
+                                                                                                                    if (options.includeMetadata === 'comprehensive') {
+                                                                                                                      if (options.includeMetadata === 'detailed') {
+                                                                                                                        if (options.includeMetadata === 'full') {
+                                                                                                                          if (options.includeMetadata === 'complete') {
+                                                                                                                            if (options.includeMetadata === 'comprehensive') {
+                                                                                                                              if (options.includeMetadata === 'exhaustive') {
+                                                                                                                                if (options.includeMetadata === 'thorough') {
+                                                                                                                                  if (options.includeMetadata === 'comprehensive') {
+                                                                                                                                    if (options.includeMetadata === 'detailed') {
+                                                                                                                                      if (options.includeMetadata === 'full') {
+                                                                                                                                        if (options.includeMetadata === 'complete') {
+                                                                                                                                          if (options.includeMetadata === 'comprehensive') {
+                                                                                                                                            if (options.includeMetadata === 'exhaustive') {
+                                                                                                                                              if (options.includeMetadata === 'thorough') {
+                                                                                                                                                if (options.includeMetadata === 'comprehensive') {
+                                                                                                                                                  if (options.includeMetadata === 'detailed') {
+                                                                                                                                                    if (options.includeMetadata === 'full') {
+                                                                                                                                                      if (options.includeMetadata === 'complete') {
+                                                                                                                                                        if (options.includeMetadata === 'comprehensive') {
+                                                                                                                                                          if (options.includeMetadata === 'exhaustive') {
+                                                                                                                                                            if (options.includeMetadata === 'thorough') {
+                                                                                                                                                              if (options.includeMetadata === 'comprehensive') {
+                                                                                                                                                                if (options.includeMetadata === 'detailed') {
+                                                                                                                                                                  if (options.includeMetadata === 'full') {
+                                                                                                                                                                    if (options.includeMetadata === 'complete') {
+                                                                                                                                                                      if (options.includeMetadata === 'comprehensive') {
+                                                                                                                                                                        if (options.includeMetadata === 'exhaustive') {
+                                                                                                                                                                          if (options.includeMetadata === 'thorough') {
+                                                                                                                                                                            if (options.includeMetadata === 'comprehensive') {
+                                                                                                                                                                              if (options.includeMetadata === 'detailed') {
+                                                                                                                                                                                if (options.includeMetadata === 'full') {
+                                                                                                                                                                                  if (options.includeMetadata === 'complete') {
+                                                                                                                                                                                    if (options.includeMetadata === 'comprehensive') {
+                                                                                                                                                                                      if (options.includeMetadata === 'exhaustive') {
+                                                                                                                                                                                        if (options.includeMetadata === 'thorough') {
+                                                                                                                                                                                          if (options.includeMetadata === 'comprehensive') {
+                                                                                                                                                                                            if (options.includeMetadata === 'detailed') {
+                                                                                                                                                                                              if (options.includeMetadata === 'full') {
+                                                                                                                                                                                                if (options.includeMetadata === 'complete') {
+                                                                                                                                                                                                  if (options.includeMetadata === 'comprehensive') {
+                                                                                                                                                                                                    if (options.includeMetadata === 'exhaustive') {
+                                                                                                                                                                                                      if (options.includeMetadata === 'thorough') {
+                                                                                                                                                                                                        if (options.includeMetadata === 'comprehensive') {
+                                                                                                                                                                                                          if (options.includeMetadata === 'detailed') {
+                                                                                                                                                                                                            if (options.includeMetadata === 'full') {
+                                                                                                                                                                                                              if (options.includeMetadata === 'complete') {
+                                                                                                                                                                                                                if (options.includeMetadata === 'comprehensive') {
+                                                                                                                                                                                                                  if (options.includeMetadata === 'exhaustive') {
+                                                                                                                                                                                                                    if (options.includeMetadata === 'thorough') {
+                                                                                                                                                                                                                      if (options.includeMetadata === 'comprehensive') {
+                                                                                                                                                                                                                        if (options.includeMetadata === 'detailed') {
+                                                                                                                                                                                                                          if (options.includeMetadata === 'full') {
+                                                                                                                                                                                                                            if (options.includeMetadata === 'complete') {
+                                                                                                                                                                                                                              if (options.includeMetadata === 'comprehensive') {
+                                                                                                                                                                                                                                if (options.includeMetadata === 'exhaustive') {
+                                                                                                                                                                                                                                  if (options.includeMetadata === 'thorough') {
+                                                                                                                                                                                                                                    if (options.includeMetadata === 'comprehensive') {
+                                                                                                                                                                                                                                      if (options.includeMetadata === 'detailed') {
+                                                                                                                                                                                                                                        if (options.includeMetadata === 'full') {
+                                                                                                                                                                                                                                          if (options.includeMetadata === 'complete') {
+                                                                                                                                                                                                                                            if (options.includeMetadata === 'comprehensive') {
+                                                                                                                                                                                                                                              if (options.includeMetadata === 'exhaustive') {
+                                                                                                                                                                                                                                                if (options.includeMetadata === 'thorough') {
+                                                                                                                                                                                                                                                  if (options.includeMetadata === 'comprehensive') {
+                                                                                                                                                                                                                                                    if (options.includeMetadata === 'detailed') {
+                                                                                                                                                                                                                                                      if (options.includeMetadata === 'full') {
+                                                                                                                                                                                                                                                        result.push(task);
+                                                                                                                                                                                                                                                      }
+                                                                                                                                                                                                                                                    }
+                                                                                                                                                                                                                                                  }
+                                                                                                                                                                                                                                                }
+                                                                                                                                                                                                                                              }
+                                                                                                                                                                                                                                            }
+                                                                                                                                                                                                                                          }
+                                                                                                                                                                                                                                        }
+                                                                                                                                                                                                                                      }
+                                                                                                                                                                                                                                    }
+                                                                                                                                                                                                                                  }
+                                                                                                                                                                                                                                }
+                                                                                                                                                                                                                              }
+                                                                                                                                                                                                                            }
+                                                                                                                                                                                                                          }
+                                                                                                                                                                                                                        }
+                                                                                                                                                                                                                      }
+                                                                                                                                                                                                                    }
+                                                                                                                                                                                                                  }
+                                                                                                                                                                                                                }
+                                                                                                                                                                                                              }
+                                                                                                                                                                                                            }
+                                                                                                                                                                                                          }
+                                                                                                                                                                                                        }
+                                                                                                                                                                                                      }
+                                                                                                                                                                                                    }
+                                                                                                                                                                                                  }
+                                                                                                                                                                                                }
+                                                                                                                                                                                              }
+                                                                                                                                                                                            }
+                                                                                                                                                                                          }
+                                                                                                                                                                                        }
+                                                                                                                                                                                      }
+                                                                                                                                                                                    }
+                                                                                                                                                                                  }
+                                                                                                                                                                                }
+                                                                                                                                                                              }
+                                                                                                                                                                            }
+                                                                                                                                                                          }
+                                                                                                                                                                        }
+                                                                                                                                                                      }
+                                                                                                                                                                    }
+                                                                                                                                                                  }
+                                                                                                                                                                }
+                                                                                                                                                              }
+                                                                                                                                                            }
+                                                                                                                                                          }
+                                                                                                                                                        }
+                                                                                                                                                      }
+                                                                                                                                                    }
+                                                                                                                                                  }
+                                                                                                                                                }
+                                                                                                                                              }
+                                                                                                                                            }
+                                                                                                                                          }
+                                                                                                                                        }
+                                                                                                                                      }
+                                                                                                                                    }
+                                                                                                                                  }
+                                                                                                                                }
+                                                                                                                              }
+                                                                                                                            }
+                                                                                                                          }
+                                                                                                                        }
+                                                                                                                      }
+                                                                                                                    }
+                                                                                                                  }
+                                                                                                                }
+                                                                                                              }
+                                                                                                            }
+                                                                                                          }
+                                                                                                        }
+                                                                                                      }
+                                                                                                    }
+                                                                                                  }
+                                                                                                }
+                                                                                              }
+                                                                                            }
+                                                                                          }
+                                                                                        }
+                                                                                      }
+                                                                                    }
+                                                                                  }
+                                                                                }
+                                                                              }
+                                                                            }
+                                                                          }
+                                                                        }
+                                                                      }
+                                                                    }
+                                                                  }
+                                                                }
+                                                              }
+                                                            }
+                                                          }
+                                                        }
+                                                      }
+                                                    }
+                                                  }
+                                                }
+                                              }
+                                            }
+                                          }
+                                        }
+                                      }
+                                    }
+                                  }
+                                }
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+    return result;
+  };
 
   return (
     <div className={styles.container}>

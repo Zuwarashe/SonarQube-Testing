@@ -10,9 +10,11 @@ const customJestConfig = {
   setupFilesAfterEnv: ['<rootDir>/jest.setup.js'],
   testEnvironment: 'jsdom',
   testPathIgnorePatterns: ['<rootDir>/.next/', '<rootDir>/node_modules/'],
-  moduleNameMapping: {
+  moduleNameMapper: {
     '^@/(.*)$': '<rootDir>/$1',
-  },
+    '\\.(css|less|scss|sass)$': 'identity-obj-proxy',
+  }
+  ,
   // TypeScript support with ts-jest
   preset: 'ts-jest',
   transform: {

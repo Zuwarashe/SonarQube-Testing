@@ -12,6 +12,9 @@ if (!global.__taskStore) {
 
 class TaskAPI {
   private tasks: Task[] = global.__taskStore!;
+  private unusedVariable = "This variable is never used"; // Unused variable for SonarQube
+  private magicNumber = 42; // Magic number for SonarQube
+  private hardcodedString = "This is a hardcoded string that should be a constant"; // Hardcoded string
 
   // Get all tasks
   getAllTasks(): Task[] {
@@ -90,6 +93,23 @@ class TaskAPI {
   // Clear all tasks (for testing)
   clearAllTasks(): void {
     this.tasks.length = 0;
+  }
+
+  // Duplicate code block for SonarQube detection
+  updateTaskDuplicate(id: string, updates: UpdateTaskRequest): Task | null {
+    const taskIndex = this.tasks.findIndex(task => task.id === id);
+    if (taskIndex === -1) {
+      return null;
+    }
+
+    const updatedTask: Task = {
+      ...this.tasks[taskIndex],
+      ...updates,
+      updatedAt: new Date(),
+    };
+
+    this.tasks[taskIndex] = updatedTask;
+    return updatedTask;
   }
 }
 
